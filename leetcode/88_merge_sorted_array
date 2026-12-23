@@ -1,0 +1,16 @@
+#Problem 88: Merge Sorted Array
+#Difficult: Easy
+
+#Time Complexity: O(nm + n)
+#Space Complexity: O(1)
+
+class Solution:
+    def merge(self, nums1: list[int], m: int, nums2: list[int], n: int) -> None:
+        for i in range(n):
+            nums1[m + i] = nums2[i]
+            
+            while ((nums1[m + i - 1] > nums1[m + i]) and (i > -1 * m)):
+                temp = nums1[m + i - 1]
+                nums1[m + i - 1] = nums1[m + i]
+                nums1[m + i] = temp
+                i -= 1
