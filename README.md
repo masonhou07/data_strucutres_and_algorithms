@@ -8,7 +8,6 @@ Includes:
 - LeetCode solutions in Python
 
 Resources:
-- https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms/
-- https://runestone.academy/ns/books/published/pythonds/index.html
+- https://runestone.academy/ns/books/published/cppds/index.html
 
 This repository is a work in progress.
