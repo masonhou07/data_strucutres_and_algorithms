@@ -1,10 +1,10 @@
 #include <iostream>
-#include "queue.hpp"
+#include "deque.hpp"
 
 using namespace std;
 
 int main() {
-    Queue<int> q;
+    Deque<int> q;
 
     cout << "Size: " << q.size() << endl;
     cout << "Empty: " << q.empty() << endl;
