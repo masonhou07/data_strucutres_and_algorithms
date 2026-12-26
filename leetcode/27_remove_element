@@ -6,7 +6,6 @@
 
 class Solution:
     def removeElement(self, nums: list[int], val: int) -> int:
-        k = 0
         p1 = 0
         p2 = len(nums) - 1
         while (p2 >= p1):
@@ -17,6 +16,5 @@ class Solution:
                 p2 -= 1
             else:
                 p1 += 1
-                k += 1
-        return k
+        return p1
         
